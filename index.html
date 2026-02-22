@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Traveler.online | Media Kit</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        background-color: #8B5E3C; /* Matched to theme brown */
+        font-family: 'Poppins', sans-serif;
+      }
+      .font-montserrat {
+        font-family: 'Montserrat', sans-serif;
+      }
+      /* Hide scrollbar */
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+
+      /* Horizontal Scroll */
+      @keyframes scroll {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-50%); }
+      }
+      .animate-scroll {
+        animation: scroll 30s linear infinite;
+      }
+
+      /* Vertical Scroll Up */
+      @keyframes scroll-up {
+        0% { transform: translateY(0); }
+        100% { transform: translateY(-50%); }
+      }
+      .animate-scroll-up {
+        animation: scroll-up 15s linear infinite;
+      }
+
+      /* Vertical Scroll Down */
+      @keyframes scroll-down {
+        0% { transform: translateY(-50%); }
+        100% { transform: translateY(0); }
+      }
+      .animate-scroll-down {
+        animation: scroll-down 15s linear infinite;
+      }
+
+      /* Pause on Hover */
+      .pause-on-hover:hover .animate-scroll-up,
+      .pause-on-hover:hover .animate-scroll-down {
+        animation-play-state: paused;
+      }
+
+      /* PRINT / PDF OPTIMIZATION */
+      @media print {
+        body {
+          background: #8B5E3C !important;
+          padding: 0 !important;
+        }
+        #root {
+          padding: 0 !important;
+        }
+        * {
+          -webkit-print-color-adjust: exact !important;
+          print-color-adjust: exact !important;
+        }
+        .w-full.max-w-\[430px\] {
+          max-width: 100% !important;
+          border: none !important;
+          box-shadow: none !important;
+          height: auto !important;
+          overflow: visible !important;
+        }
+        .animate-scroll, .animate-scroll-up, .animate-scroll-down {
+          animation: none !important;
+          transform: none !important;
+        }
+        .h-\[550px\] {
+          height: auto !important;
+          overflow: visible !important;
+        }
+        .pdf-hide {
+          display: none !important;
+        }
+        .grid-cols-2 {
+          display: grid !important;
+          grid-template-columns: repeat(2, 1fr) !important;
+        }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
